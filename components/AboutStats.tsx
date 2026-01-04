@@ -42,11 +42,11 @@ export default function AboutStats() {
             Quick stats
           </p>
           <div className="grid grid-cols-2 gap-4">
-            {stats.map((stat, index) => (
+            {stats.map((stat) => (
               <motion.div 
                 key={stat.label}
                 whileHover={{ y: -5 }}
-                className="p-6 md:p-8 rounded-[2rem] bg-zinc-50 dark:bg-white/5 border border-zinc-200 dark:border-white/10 transition-colors hover:border-blue-600/30 group cursor-trigger"
+                className="flex flex-col items-center justify-center text-center p-6 md:p-8 rounded-[2rem] bg-zinc-50 dark:bg-white/5 border border-zinc-200 dark:border-white/10 transition-colors hover:border-blue-600/30 group cursor-default"
               >
                 <p className="text-[10px] font-mono text-zinc-400 uppercase mb-2 tracking-widest group-hover:text-blue-600 transition-colors">
                   {stat.label}
