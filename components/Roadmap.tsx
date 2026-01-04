@@ -61,7 +61,7 @@ const steps = [
   { 
     id: 12, x: 86, y: 75, label: 'TV1/R1 Rwanda', 
     details: 'Served as Backend & DevOps Engineer for a Media on Demand (MoD) platform. Architected scalable server logic and automated deployment pipelines for high-traffic media streaming.', 
-    icon: '📺&📻' 
+    icon: '📺📻' 
   },
   { 
     id: 13, x: 62, y: 85, label: 'CMS Solutions', 
