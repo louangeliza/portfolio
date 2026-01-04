@@ -59,7 +59,7 @@ const steps = [
     icon: '🏆' 
   },
   { 
-    id: 12, x: 86, y: 75, label: 'TV1 Rwanda Residency', 
+    id: 12, x: 86, y: 75, label: 'TV1 Rwanda Intership & Job', 
     details: 'Served as Backend & DevOps Engineer for a Media on Demand (MoD) platform. Architected scalable server logic and automated deployment pipelines for high-traffic media streaming.', 
     icon: '📺' 
   },
