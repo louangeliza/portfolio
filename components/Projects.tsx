@@ -1,0 +1,181 @@
+"use client"
+import { useState } from "react"
+import { motion, AnimatePresence } from "framer-motion"
+import { ExternalLink, Github, ChevronDown, ChevronUp, Gamepad2, Newspaper, Database, Globe } from "lucide-react"
+
+const projects = [
+  // --- ROW 1 (Initial 4) ---
+  { 
+    title: "MoD Streaming Engine", 
+    desc: "A high-concurrency Media on Demand platform architected for TV1 Rwanda. Implemented HLS streaming protocols and automated transcoding pipelines.", 
+    tech: ["Laravel", "Docker", "FFmpeg"], 
+    size: "md:col-span-2",
+    category: "DevOps"
+  },
+  { 
+    title: "Enterprise Inventory", 
+    desc: "Scalable ERP system utilizing PostgreSQL and Laravel. Implemented complex Eloquent relations and real-time stock tracking.", 
+    tech: ["Laravel", "PostgreSQL"], 
+    size: "md:col-span-1",
+    category: "Backend"
+  },
+  { 
+    title: "EcoSync MongoDB", 
+    desc: "Non-relational data aggregator for environmental sensors. Optimized for high-velocity write operations and schema-less data.", 
+    tech: ["MongoDB", "Express", "JS"], 
+    size: "md:col-span-1",
+    category: "NoSQL"
+  },
+  { 
+    title: "Neural Portfolio", 
+    desc: "High-performance interface with custom Framer Motion logic and Next.js 15 Server Components.", 
+    tech: ["Next.js", "Tailwind", "Framer"], 
+    size: "md:col-span-2",
+    category: "Frontend"
+  },
+  
+  // --- ROW 2 (Next 4) ---
+  { 
+    title: "Shadow Realm RPG", 
+    desc: "2D side-scroller built in Unity. Integrated C# scripts for procedural level generation and state-machine-based AI.", 
+    tech: ["Unity", "C#", "Aseprite"], 
+    size: "md:col-span-1",
+    category: "Game Dev"
+  },
+  { 
+    title: "DevPulse Newsletter", 
+    desc: "Automated technical newsletter engine. Integrates headless WordPress via REST API to deliver curated content to 10k+ subscribers.", 
+    tech: ["WordPress", "PHP", "React"], 
+    size: "md:col-span-2",
+    category: "Marketing Tech"
+  },
+  { 
+    title: "Java Spring Fintech", 
+    desc: "Banking microservice ensuring transactional ACID compliance with Hibernate ORM and Spring Security.", 
+    tech: ["Java", "Spring Boot", "MySQL"], 
+    size: "md:col-span-2",
+    category: "Enterprise"
+  },
+  { 
+    title: "Python Market Hub", 
+    desc: "Data-mining dashboard utilizing Django and Pandas to visualize market trends scraped from global APIs.", 
+    tech: ["Python", "Django", "Pandas"], 
+    size: "md:col-span-1",
+    category: "Data Science"
+  },
+
+  // --- ROW 3 (Final 4) ---
+  { 
+    title: "React Native Fitness", 
+    desc: "Cross-platform mobile app for workout tracking. Features Firebase auth and offline-first data persistence.", 
+    tech: ["React Native", "Firebase"], 
+    size: "md:col-span-1",
+    category: "Mobile"
+  },
+  { 
+    title: "Kubernetes Cluster", 
+    desc: "Infrastructure as Code project. Orchestrated a high-availability cluster for microservice scaling and auto-healing.", 
+    tech: ["Kubernetes", "Linux", "Go"], 
+    size: "md:col-span-1",
+    category: "Infrastructure"
+  },
+  { 
+    title: "Smart Contract DEX", 
+    desc: "Decentralized exchange prototype focusing on secure C++ backend logic for ledger reconciliation.", 
+    tech: ["C++", "Blockchain", "Linux"], 
+    size: "md:col-span-1",
+    category: "Systems"
+  },
+  { 
+    title: "Interactive WebGL Mall", 
+    desc: "3D virtual shopping environment built with Three.js. Real-time lighting and spatial audio integration.", 
+    tech: ["Three.js", "WebGL", "Next.js"], 
+    size: "md:col-span-3",
+    category: "VR/AR"
+  }
+]
+
+export default function Projects() {
+  const [displayCount, setDisplayCount] = useState(4);
+  
+  const handleViewMore = () => {
+    if (displayCount < projects.length) {
+      setDisplayCount(prev => prev + 4);
+    } else {
+      setDisplayCount(4);
+      document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const visibleProjects = projects.slice(0, displayCount);
+
+  return (
+    <section id="projects" className="py-24 px-6 max-w-6xl mx-auto overflow-hidden">
+      <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+        <div className="max-w-xl">
+          <h2 className="text-sm font-bold tracking-[0.3em] text-blue-600 uppercase mb-4">Projects Arsenal</h2>
+          <h3 className="text-4xl md:text-5xl font-black tracking-tighter uppercase leading-none">Engineering <br/> Mastery.</h3>
+        </div>
+        
+        <button 
+          onClick={handleViewMore}
+          className="group flex items-center gap-3 px-8 py-4 bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 transition-all rounded-2xl font-black text-xs uppercase tracking-widest cursor-trigger hover:scale-105 active:scale-95"
+        >
+          {displayCount >= projects.length ? (
+            <>Collapse View <ChevronUp size={18} /></>
+          ) : (
+            <>Expand Arsenal ({displayCount}/{projects.length}) <ChevronDown size={18} /></>
+          )}
+        </button>
+      </div>
+
+      <motion.div layout className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <AnimatePresence mode="popLayout">
+          {visibleProjects.map((p, i) => (
+            <motion.div 
+              key={p.title}
+              layout
+              initial={{ opacity: 0, scale: 0.9, y: 30 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.9, y: 30 }}
+              transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
+              whileHover={{ y: -10 }} 
+              className={`${p.size} group relative overflow-hidden rounded-[2.5rem] bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-white/5 p-8 md:p-10`}
+            >
+              <div className="relative z-10 h-full flex flex-col">
+                <div className="flex justify-between items-start mb-6">
+                  <span className="text-[10px] font-mono font-black text-blue-600 uppercase tracking-widest bg-blue-100 dark:bg-blue-600/10 px-3 py-1 rounded-md">
+                    {p.category}
+                  </span>
+                  <div className="flex gap-4">
+                    <Github size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
+                    <ExternalLink size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
+                  </div>
+                </div>
+
+                <h3 className="text-2xl md:text-3xl font-black tracking-tighter mb-4 uppercase leading-tight">
+                  {p.title}
+                </h3>
+                
+                <p className="text-zinc-500 dark:text-zinc-400 mb-8 text-sm leading-relaxed font-medium">
+                  {p.desc}
+                </p>
+                
+                <div className="mt-auto flex flex-wrap gap-2">
+                  {p.tech.map(t => (
+                    <span key={t} className="text-[9px] font-bold px-3 py-1 rounded-lg bg-white dark:bg-black/30 border border-zinc-200 dark:border-white/10 text-zinc-600 dark:text-zinc-400 uppercase">
+                      {t}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Decorative accent */}
+              <div className="absolute bottom-0 right-0 w-32 h-32 bg-blue-600/10 rounded-full blur-3xl -mb-16 -mr-16 group-hover:bg-blue-600/20 transition-all duration-500" />
+            </motion.div>
+          ))}
+        </AnimatePresence>
+      </motion.div>
+    </section>
+  )
+}
