@@ -3,12 +3,12 @@ import { motion } from "framer-motion"
 
 export default function AboutStats() {
   const stats = [
-    { label: "Projects Completed", value: "10+" },
-    { label: "Deployed Apps", value: "6" },
-    { label: "Hackathons", value: "3" },
-    { label: "Bootcamps", value: "2" },
+    { label: "Projects Completed", value: "10 +" },
+    { label: "Deployed Apps", value: "6 +" },
+    { label: "Hackathons", value: "3 +" },
+    { label: "Bootcamps", value: "4" },
     { label: "Years Experience", value: "5" },
-    { label: "Clients", value: "5+" },
+    { label: "Clients", value: "10 +" },
   ]
 
   return (
