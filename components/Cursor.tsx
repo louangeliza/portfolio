@@ -45,12 +45,14 @@ export default function Cursor() {
   // If mobile or not visible, don't render anything
   if (isMobile || !isVisible) return null
 
-  const syncTransition = {
-    type: "spring",
-    stiffness: 1200,
-    damping: 50,
-    mass: 0.1,
-  }
+  // Inside components/Cursor.tsx
+
+const syncTransition = {
+  type: "spring" as const, // The "as const" tells TypeScript this is exactly "spring", not just any string
+  stiffness: 100, // or your specific value
+  damping: 20,    // or your specific value
+  mass: 1,        // or your specific value
+};
 
   return (
     <div className="fixed top-0 left-0 w-full h-full pointer-events-none z-[9999] overflow-hidden">
