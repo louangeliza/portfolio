@@ -6,12 +6,14 @@ import { ExternalLink, Github, ChevronDown, ChevronUp, Gamepad2, Newspaper, Data
 const projects = [
   // --- ROW 1 (Initial 4) ---
   { 
-    title: "MoD Streaming Engine", 
-    desc: "A high-concurrency Media on Demand platform architected for TV1 Rwanda. Implemented HLS streaming protocols and automated transcoding pipelines.", 
-    tech: ["Laravel", "Docker", "FFmpeg"], 
-    size: "md:col-span-2",
-    category: "DevOps"
-  },
+  title: "Personal Blog", 
+  desc: "A minimalist blogging platform documenting real-time development experiences, debugging sessions, and learning processes. Focused on clarity, raw iteration, and developer storytelling.", 
+  tech: ["HTML", "CSS"], 
+  size: "md:col-span-1",
+  category: "Writing",
+  github: "https://github.com/louangeliza/louangeliza.github.io",
+  live: "https://louangeliza.github.io"
+},
   { 
     title: "Enterprise Inventory", 
     desc: "Scalable ERP system utilizing PostgreSQL and Laravel. Implemented complex Eloquent relations and real-time stock tracking.", 
