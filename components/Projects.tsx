@@ -10,7 +10,7 @@ const projects = [
   desc: "A minimalist blogging platform documenting real-time development experiences, debugging sessions, and learning processes. Focused on clarity, raw iteration, and developer storytelling.", 
   tech: ["HTML", "CSS"], 
   size: "md:col-span-1",
-  category: "Writing",
+  category: "Frontend",
   github: "https://github.com/louangeliza/louangeliza.github.io",
   live: "https://louangeliza.github.io"
 },
@@ -149,10 +149,19 @@ export default function Projects() {
                   <span className="text-[10px] font-mono font-black text-blue-600 uppercase tracking-widest bg-blue-100 dark:bg-blue-600/10 px-3 py-1 rounded-md">
                     {p.category}
                   </span>
-                  <div className="flex gap-4">
-                    <Github size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
-                    <ExternalLink size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
-                  </div>
+                 <div className="flex gap-4">
+  {p.github && (
+    <a href={p.github} target="_blank" rel="noopener noreferrer">
+      <Github size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
+    </a>
+  )}
+
+  {p.live && (
+    <a href={p.live} target="_blank" rel="noopener noreferrer">
+      <ExternalLink size={20} className="text-zinc-400 hover:text-blue-600 cursor-trigger transition-colors" />
+    </a>
+  )}
+</div>
                 </div>
 
                 <h3 className="text-2xl md:text-3xl font-black tracking-tighter mb-4 uppercase leading-tight">
