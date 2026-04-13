@@ -15,12 +15,14 @@ const projects = [
   live: "https://louangeliza.github.io"
 },
   { 
-    title: "Enterprise Inventory", 
-    desc: "Scalable ERP system utilizing PostgreSQL and Laravel. Implemented complex Eloquent relations and real-time stock tracking.", 
-    tech: ["Laravel", "PostgreSQL"], 
-    size: "md:col-span-1",
-    category: "Backend"
-  },
+  title: "Murakaza Restaurant", 
+  desc: "A modern restaurant website designed to showcase menu offerings, gallery visuals, and reservation flows. Built with a responsive, component-based frontend and smooth user interactions to create an engaging dining experience online.", 
+  tech: ["React", "TypeScript", "Tailwind", "Vite"], 
+  size: "md:col-span-1",
+  category: "Frontend",
+  github: "https://github.com/louangeliza/Murakaza-Rest",
+  live: "https://murakaza.netlify.app"
+},
   { 
     title: "EcoSync MongoDB", 
     desc: "Non-relational data aggregator for environmental sensors. Optimized for high-velocity write operations and schema-less data.", 
