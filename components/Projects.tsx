@@ -11,6 +11,7 @@ const projects = [
   tech: ["HTML", "CSS"], 
   size: "md:col-span-1",
   category: "Frontend",
+  github: "",
   live: "https://louangeliza.github.io"
 },
   { 
@@ -19,6 +20,7 @@ const projects = [
   tech: ["React", "TypeScript", "Tailwind", "Vite"], 
   size: "md:col-span-1",
   category: "Frontend",
+  github: "",
   live: "https://murakaza.netlify.app"
 },
   { 
@@ -27,6 +29,7 @@ const projects = [
     tech: ["MongoDB", "Express", "JS"], 
     size: "md:col-span-1",
     category: "NoSQL",
+    github: "",
     live: "https://murakaza.netlify.app"
 
   },
@@ -36,6 +39,7 @@ const projects = [
   tech: ["React", "Node.js", "MongoDB", "REST API"],
   size: "md:col-span-2",
   category: "Media & Streaming",
+  github: "",
   live: "https://prime.tv1.rw/en"
 },
   
