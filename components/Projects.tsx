@@ -30,7 +30,7 @@ const projects = [
     size: "md:col-span-1",
     category: "NoSQL",
     github: "",
-    live: "https://murakaza.netlify.app"
+    live: ""
 
   },
 {
