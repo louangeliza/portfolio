@@ -11,7 +11,6 @@ const projects = [
   tech: ["HTML", "CSS"], 
   size: "md:col-span-1",
   category: "Frontend",
-  github: "https://github.com/louangeliza/louangeliza.github.io",
   live: "https://louangeliza.github.io"
 },
   { 
@@ -20,7 +19,6 @@ const projects = [
   tech: ["React", "TypeScript", "Tailwind", "Vite"], 
   size: "md:col-span-1",
   category: "Frontend",
-  github: "https://github.com/louangeliza/Murakaza-Rest",
   live: "https://murakaza.netlify.app"
 },
   { 
@@ -28,15 +26,18 @@ const projects = [
     desc: "Non-relational data aggregator for environmental sensors. Optimized for high-velocity write operations and schema-less data.", 
     tech: ["MongoDB", "Express", "JS"], 
     size: "md:col-span-1",
-    category: "NoSQL"
+    category: "NoSQL",
+    live: "https://murakaza.netlify.app"
+
   },
-  { 
-    title: "Neural Portfolio", 
-    desc: "High-performance interface with custom Framer Motion logic and Next.js 15 Server Components.", 
-    tech: ["Next.js", "Tailwind", "Framer"], 
-    size: "md:col-span-2",
-    category: "Frontend"
-  },
+{
+  title: "TV1 Prime",
+  desc: "Digital media platform for TV1 Rwanda providing live TV streaming, news, video-on-demand content, radio streaming, notifications, and multimedia access across devices.", 
+  tech: ["React", "Node.js", "MongoDB", "REST API"],
+  size: "md:col-span-2",
+  category: "Media & Streaming",
+  live: "https://prime.tv1.rw/en"
+}
   
   // --- ROW 2 (Next 4) ---
   { 
