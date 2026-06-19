@@ -37,7 +37,7 @@ const projects = [
   size: "md:col-span-2",
   category: "Media & Streaming",
   live: "https://prime.tv1.rw/en"
-}
+},
   
   // --- ROW 2 (Next 4) ---
   { 
