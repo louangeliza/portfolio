@@ -5,14 +5,14 @@ import { ExternalLink, Github, ChevronDown, ChevronUp, Gamepad2, Newspaper, Data
 
 const projects = [
   // --- ROW 1 (Initial 4) ---
-  { 
-  title: "Personal Blog", 
-  desc: "A minimalist blogging platform documenting real-time development experiences, debugging sessions, and learning processes. Focused on clarity, raw iteration, and developer storytelling.", 
-  tech: ["Next.js", "WordPress"], 
+ {
+  title: "Liza Notes — Personal Blog",
+  desc: "A personal blog and headless CMS project built with Next.js 15, React, and Tailwind CSS, using WordPress.com as the content backend via the REST API. Features a custom newsletter subscription flow, dynamic post and comment rendering, and a fully responsive editorial design system. Deployed on Vercel.",
+  tech: ["Next.js", "React", "Tailwind CSS", "WordPress REST API", "Vercel"],
   size: "md:col-span-1",
   category: "Frontend",
   github: "",
-  live: "https://personal-repo-brown.vercel.app/posts"
+  live: "https://personal-repo-brown.vercel.app"
 },
   { 
   title: "Murakaza Restaurant", 
