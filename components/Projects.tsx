@@ -8,11 +8,11 @@ const projects = [
   { 
   title: "Personal Blog", 
   desc: "A minimalist blogging platform documenting real-time development experiences, debugging sessions, and learning processes. Focused on clarity, raw iteration, and developer storytelling.", 
-  tech: ["HTML", "CSS"], 
+  tech: ["Next.js", "WordPress"], 
   size: "md:col-span-1",
   category: "Frontend",
   github: "",
-  live: "https://louangeliza.github.io"
+  live: "https://personal-repo-brown.vercel.app/posts"
 },
   { 
   title: "Murakaza Restaurant", 
