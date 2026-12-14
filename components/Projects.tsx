@@ -164,7 +164,7 @@ export default function Projects() {
               {p.featured && (
                 <div className="relative z-10 mb-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-white/10 bg-white dark:bg-zinc-950 shadow-xl">
                   <img
-                    src="/projects/windmart-dashboard.png"
+                    src="/windmart-dashboard.png"
                     alt="Windmart Supermarket MIS dashboard showing sales performance and inventory overview"
                     className="block h-auto w-full object-cover object-top"
                   />
