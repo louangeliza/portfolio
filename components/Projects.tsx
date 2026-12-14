@@ -149,7 +149,7 @@ export default function Projects() {
               exit={{ opacity: 0, scale: 0.9, y: 30 }}
               transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
               whileHover={{ y: -10 }} 
-              className={`${p.size} group relative overflow-hidden rounded-[2.5rem] bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-white/5 p-8 md:p-10`}
+              className={`${p.size} group relative overflow-hidden rounded-[2.5rem] bg-zinc-50 dark:bg-zinc-900 border border-zinc-200 dark:border-white/5 p-8 md:p-10 ${p.featured ? "md:p-10" : ""}`}
             >
               <div className="relative z-10 h-full flex flex-col">
                 <div className="flex justify-between items-start mb-6">
