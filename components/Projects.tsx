@@ -163,23 +163,11 @@ export default function Projects() {
             >
               {p.featured && (
                 <div className="relative z-10 mb-8 overflow-hidden rounded-2xl border border-zinc-200 dark:border-white/10 bg-white dark:bg-zinc-950 shadow-xl">
-                  <div className="flex items-center justify-between gap-4 border-b border-zinc-200 dark:border-white/10 px-5 py-3">
-                    <div className="flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-blue-600" /><span className="text-xs font-bold text-zinc-800 dark:text-zinc-200">Windmart · Store Dashboard</span></div>
-                    <span className="text-[10px] font-semibold text-zinc-400">SYSTEM PREVIEW</span>
-                  </div>
-                  <div className="grid grid-cols-[92px_1fr] sm:grid-cols-[140px_1fr] min-h-[220px]">
-                    <div className="space-y-3 border-r border-zinc-200 dark:border-white/10 bg-zinc-50 dark:bg-zinc-900/70 p-3">
-                      <div className="mb-5 h-3 w-14 rounded bg-blue-600/80" />
-                      {["Dashboard", "Point of Sale", "Inventory", "Purchases", "Reports"].map((item, index) => <div key={item} className={`rounded-md px-2 py-2 text-[9px] sm:text-[10px] font-semibold ${index === 0 ? "bg-blue-600/10 text-blue-600" : "text-zinc-400"}`}>{item}</div>)}
-                    </div>
-                    <div className="space-y-4 p-4 sm:p-5">
-                      <div className="flex items-center justify-between"><div><div className="text-sm font-black text-zinc-800 dark:text-zinc-100">Overview</div><div className="text-[9px] text-zinc-400">Store performance at a glance</div></div><div className="rounded-md bg-blue-600 px-3 py-1.5 text-[9px] font-bold text-white">This month</div></div>
-                      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                        {[[ "Total Sales", "RWF 8.4M" ], [ "Orders", "1,284" ], [ "Products", "356" ], [ "Low Stock", "12" ]].map(([label, value]) => <div key={label} className="rounded-lg border border-zinc-200 dark:border-white/10 p-2 sm:p-3"><div className="text-[8px] sm:text-[9px] text-zinc-400">{label}</div><div className="mt-1 text-xs sm:text-sm font-black text-zinc-800 dark:text-zinc-100">{value}</div></div>)}
-                      </div>
-                      <div className="rounded-lg border border-zinc-200 dark:border-white/10 p-3"><div className="mb-3 text-[10px] font-bold text-zinc-600 dark:text-zinc-300">Sales overview</div><div className="flex h-16 items-end gap-2">{[34,55,42,76,60,88,68,96,72,82,58,100].map((height,index)=><div key={index} className="flex-1 rounded-t-sm bg-blue-600/70" style={{height:`${height}%`}} />)}</div></div>
-                    </div>
-                  </div>
+                  <img
+                    src="/projects/windmart-dashboard.png"
+                    alt="Windmart Supermarket MIS dashboard showing sales performance and inventory overview"
+                    className="block h-auto w-full object-cover object-top"
+                  />
                 </div>
               )}
               <div className="relative z-10 h-full flex flex-col">
